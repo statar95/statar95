@@ -1,8 +1,8 @@
 ### hi
 
-early stage investor, wannabe builder. on a permanent efficiency drive. it's cliche but i LOVE BUILDING.
+early stage investor, wannabe builder. on a permanent efficiency drive. it's cliche but i LOVE BUILDING tools.
 
-i've built an internal os i use, i've broken some of it down into standalone modules that are more shareable.
+most of the below is from an internal os i'be built and use - i've broken some of it down into standalone modules that are shareable.
 
 | | |
 |---|---|
